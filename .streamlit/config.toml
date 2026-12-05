@@ -1,0 +1,9 @@
+# Settings for the demo and for deployment (run streamlit from this folder so it is picked up).
+[client]
+toolbarMode = "viewer"        # hide developer options (Deploy button, rerun settings)
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 50            # MB; an episode CSV is well under 1 MB

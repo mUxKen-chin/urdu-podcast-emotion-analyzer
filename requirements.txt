@@ -1,0 +1,10 @@
+# Streamlit Community Cloud, Python 3.12 (choose 3.12 in "Advanced settings"). Versions tested locally.
+# PyTorch: the CPU-only Linux wheel (210 MB) instead of the multi-GB CUDA build.
+torch @ https://download.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl
+transformers==5.25.1
+huggingface_hub==2.5.0
+sentencepiece==0.2.3
+streamlit==1.68.0
+altair==6.3.0
+pandas==3.1.2
+numpy==2.5.5

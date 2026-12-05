@@ -1,0 +1,30 @@
+{
+  "model_name": "MLP",
+  "model_type": "mlp",
+  "encoder_hf_id": "intfloat/multilingual-e5-base",
+  "prefix": "query: ",
+  "pooling": "mean",
+  "max_len": 256,
+  "d_in": 768,
+  "classes": [
+    "neutral",
+    "anger",
+    "happy",
+    "sad",
+    "fear",
+    "surprise",
+    "disgust",
+    "contempt",
+    "sarcastic",
+    "excited",
+    "sympathetic",
+    "hopeful"
+  ],
+  "k": 4,
+  "use_pos": true,
+  "use_speaker": true,
+  "train_setting": "human12",
+  "seed": 13,
+  "test_macro_f1": 0.17488943102583443,
+  "test_uar": 0.19086887577197822
+}
