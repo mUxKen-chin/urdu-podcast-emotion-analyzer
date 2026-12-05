@@ -1,6 +1,6 @@
 # 🎙️ Urdu Podcast Emotion Analyzer
 
-[![Open the app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://urdu-podcast-emotion-analyzer.streamlit.app)
+[![Open the app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://urdu-podcast-emotion-analyser.streamlit.app)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CPU-ee4c2c)
 ![Model](https://img.shields.io/badge/encoder-multilingual--e5--base-yellow)
